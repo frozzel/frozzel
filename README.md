@@ -270,7 +270,7 @@ What Sets Me Apart:
 ---
 
 
-[GitBadges](https://home.aveek.io/GitHub-Profile-Badges/) Check out these cool badges 😎😎😎
+[GitBadges](https://home.aveek.io/GitHub-Profile-Badges/) Check out these cool badges 😎😎😎😎😎😎
 
 ## ![](https://komarev.com/ghpvc/?username=frozzel&label=PROFILE+VIEWS&style=for-the-badge)
 
