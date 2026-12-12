@@ -75,7 +75,7 @@ Speak one language, hear it back in another: STT → LLM translation → TTS.<br
 </td>
 <td valign="top">
 
-**📊 [Machine-Learning Notebooks](https://github.com/frozzel/Multi-class-Classification-LLM)**<br>
+**📊 [Machine-Learning Notebooks](https://github.com/frozzel/Multi-class-Classification)**<br>
 Logistic regression (one-vs-all, one-vs-one), decision trees and linear regression on real datasets.<br>
 <sub>Python · scikit-learn · pandas · Matplotlib</sub>
 
