@@ -4,7 +4,7 @@
 <h2 align="center">AI &amp; Full-Stack Developer · Python · LLMs · RAG · Node.js</h2>
 
 <p align="center">
-I build AI that works for real businesses: voice assistants that answer from a company's own content, LLM pipelines that create and publish on autopilot, and the APIs that tie it all into the tools a business already runs on.<br>
+I build AI that works for real businesses: AI voice assistants that talk with customers and capture leads, RAG apps that answer from your own documents, LLM pipelines that create and publish on autopilot, and the APIs that tie it all into the tools a business already runs on.<br>
 13+ years running restaurant teams taught me to start with the customer's problem and ship.
 </p>
 
@@ -22,13 +22,13 @@ I build AI that works for real businesses: voice assistants that answer from a c
 
 ---
 
-### 🤖 AI Voice Assistant with RAG &nbsp;<sub>Cyrus Group Innovations · live</sub>
+### 🤖 Arwin: AI Voice Assistant &nbsp;<sub>Cyrus Group Innovations · live</sub>
 
 https://github.com/user-attachments/assets/96ac6a56-6f0e-428d-80c0-6e03ef80d4a2
 
-Ask it anything about the business and it answers out loud through a 3D avatar, using retrieval over the company's own website content so answers stay accurate. Visitor leads go straight into HubSpot.
+Visitors talk to Arwin and it answers out loud through a 3D avatar with lip-sync. It remembers the conversation, picks up lead details as they come up, sends finished leads to HubSpot with an AI-written summary, and runs an MCP server so other AI agents can use HubSpot too.
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![OpenAI](https://img.shields.io/badge/OpenAI_+_Embeddings-412991?style=flat-square&logo=openai&logoColor=white) ![Azure](https://img.shields.io/badge/Azure_Speech_+_Avatar-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=flat-square&logo=hubspot&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![OpenAI](https://img.shields.io/badge/GPT--4o-412991?style=flat-square&logo=openai&logoColor=white) ![Azure](https://img.shields.io/badge/Azure_Speech_+_Avatar-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=flat-square&logo=hubspot&logoColor=white) ![MCP](https://img.shields.io/badge/MCP_Server-111111?style=flat-square)
 
 [![Server](https://img.shields.io/badge/Server_repo-181717?style=for-the-badge&logo=github)](https://github.com/frozzel/CYRUS-SERVER) [![Client](https://img.shields.io/badge/Client_repo-181717?style=for-the-badge&logo=github)](https://github.com/frozzel/TALKING_AVATAR-MAIN) [![Demo](https://img.shields.io/badge/Try_it_live-2DD4BF?style=for-the-badge&logo=googlechrome&logoColor=black)](https://cyrusgroupinnovations.com)
 
@@ -59,18 +59,18 @@ Upload a PDF, ask it questions. Answers come from retrieved chunks of your docum
 </td>
 <td width="50%" valign="top">
 
-**🎙️ [AI Meeting Companion](https://github.com/frozzel/Business-AI-Meeting-Companion-STT)**<br>
-Transcribes a meeting, then summarizes it and pulls out the key points.<br>
-<sub>Python · Speech-to-text · LLM</sub>
+**🎙️ [Meeting Transcriber](https://github.com/frozzel/Business-AI-Meeting-Companion-STT)**<br>
+Upload a meeting recording, get a transcript. LLM summaries are next on the roadmap.<br>
+<sub>Python · Whisper · Transformers · Gradio</sub>
 
 </td>
 </tr>
 <tr>
 <td valign="top">
 
-**🐟 [Babel Fish Translator](https://github.com/frozzel/Babel-Fish-with-LLM-STT-TTS)**<br>
-Speak one language, hear it back in another: STT → LLM translation → TTS.<br>
-<sub>JavaScript · LLM · STT / TTS</sub>
+**🐟 [Babel Fish Voice Assistant](https://github.com/frozzel/Babel-Fish-with-LLM-STT-TTS)**<br>
+Talk to an AI and hear it answer: speech-to-text → LLM → text-to-speech.<br>
+<sub>Python · Flask · watsonx · Watson Speech</sub>
 
 </td>
 <td valign="top">
