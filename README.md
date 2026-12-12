@@ -118,7 +118,7 @@ Walk around a 3D world in your browser and talk to an AI character with your voi
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="42" alt="pandas">&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" height="42" alt="scikit-learn">&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="42" alt="Tailwind">&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" height="42" alt="AWS">&nbsp;
+<img src="https://skillicons.dev/icons?i=aws" height="42" alt="AWS">&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/digitalocean/digitalocean-original.svg" height="42" alt="DigitalOcean">&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/salesforce/salesforce-original.svg" height="42" alt="Salesforce">&nbsp;
 <img src="https://www.vectorlogo.zone/logos/hubspot/hubspot-icon.svg" height="42" alt="HubSpot">&nbsp;
