@@ -24,17 +24,19 @@ I build AI that works for real businesses: AI voice assistants that talk with cu
 
 ### 🤖 Arwin: AI Voice Assistant &nbsp;<sub>Cyrus Group Innovations · live</sub>
 
-https://github.com/user-attachments/assets/96ac6a56-6f0e-428d-80c0-6e03ef80d4a2
+https://github.com/user-attachments/assets/067c7f58-6555-4831-8132-580e1ad426ee
 
 Visitors talk to Arwin and it answers out loud through a 3D avatar with lip-sync. Answers come from Cyrus Group's own knowledge base through a RAG pipeline I built in-house (OpenAI embeddings, MongoDB vector storage, cosine-similarity search). It remembers the conversation, picks up lead details as they come up, sends finished leads to HubSpot with an AI-written summary, and runs an MCP server so other AI agents can use HubSpot too.
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![OpenAI](https://img.shields.io/badge/GPT--4o-412991?style=flat-square&logo=openai&logoColor=white) ![Azure](https://img.shields.io/badge/Azure_Speech_+_Avatar-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-Embeddings_+_Vector_Search-412991?style=flat-square&logo=openai&logoColor=white) ![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=flat-square&logo=hubspot&logoColor=white) ![MCP](https://img.shields.io/badge/MCP_Server-111111?style=flat-square)
 
-[![Server](https://img.shields.io/badge/Server_repo-181717?style=for-the-badge&logo=github)](https://github.com/frozzel/CYRUS-SERVER) [![Client](https://img.shields.io/badge/Client_repo-181717?style=for-the-badge&logo=github)](https://github.com/frozzel/TALKING_AVATAR-MAIN) [![Demo](https://img.shields.io/badge/Try_it_live-2DD4BF?style=for-the-badge&logo=googlechrome&logoColor=black)](https://cyrusgroupinnovations.com)
+[![Server](https://img.shields.io/badge/Server_repo-181717?style=for-the-badge&logo=github)](https://github.com/frozzel/CYRUS-SERVER) [![Client](https://img.shields.io/badge/Client_repo-181717?style=for-the-badge&logo=github)](https://github.com/frozzel/Demo_VR_Site) [![Demo](https://img.shields.io/badge/Try_it_live-2DD4BF?style=for-the-badge&logo=googlechrome&logoColor=black)](https://cyrusgroupinnovations.com)
 
 ---
 
 ### 🍽️ Harbor Street Tavern: AI Takeout Ordering &nbsp;<sub>live demo</sub>
+
+https://github.com/user-attachments/assets/85ad262e-b0c5-47af-b369-5b7fc5d9dde8
 
 Arwin as a restaurant host: talk or type your order and she builds the ticket in real time. GPT-4o changes the order only through tool calls that are checked against the menu in code, so the AI can't invent items or prices. Paid add-ons and upsells are charged correctly (all money math in cents), allergy answers come only from menu data, she reads the order back, and phone and email are typed instead of spoken. Built on 30 years of running restaurants.
 
