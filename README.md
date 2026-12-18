@@ -34,6 +34,16 @@ Visitors talk to Arwin and it answers out loud through a 3D avatar with lip-sync
 
 ---
 
+### 🍽️ Harbor Street Tavern: AI Takeout Ordering &nbsp;<sub>live demo</sub>
+
+Arwin as a restaurant host: talk or type your order and she builds the ticket in real time. GPT-4o changes the order only through tool calls that are checked against the menu in code, so the AI can't invent items or prices. Paid add-ons and upsells are charged correctly (all money math in cents), allergy answers come only from menu data, she reads the order back, and phone and email are typed instead of spoken. Built on 30 years of running restaurants.
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![OpenAI](https://img.shields.io/badge/GPT--4o_Tool_Calling-412991?style=flat-square&logo=openai&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Azure](https://img.shields.io/badge/Azure_Speech-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+
+[![Demo](https://img.shields.io/badge/Order_from_Arwin-2DD4BF?style=for-the-badge&logo=googlechrome&logoColor=black)](https://cyrusgroupinnovations.com/demo) [![Server](https://img.shields.io/badge/Server_repo-181717?style=for-the-badge&logo=github)](https://github.com/frozzel/CYRUS-SERVER) [![Client](https://img.shields.io/badge/Client_repo-181717?style=for-the-badge&logo=github)](https://github.com/frozzel/Demo_VR_Site)
+
+---
+
 <a href="https://github.com/frozzel/uni-server"><img src="https://github.com/frozzel/frozzel/blob/63a9fc8f1afe7447e8074be5e67a79bfa6c3c591/Black%20Playful%20Animated%20Welcome%20Channel%20Youtube%20Intro%20Video.gif" width="100%"></a>
 
 ### ⚡ AI Content Automation Server &nbsp;<sup>`v3.2.1`</sup>
@@ -82,6 +92,16 @@ Logistic regression (one-vs-all, one-vs-one), decision trees and linear regressi
 </td>
 </tr>
 </table>
+
+---
+
+### 📬 mail-drafts-mcp: Safe AI Email Triage
+
+A security-minded MCP server that lets Claude triage Apple Mail and save reply drafts, with no send, delete or move code by design. Email text reaches AppleScript only as arguments, never as script source, so a malicious email can't inject commands. About 280 lines, and it needs only macOS Automation permission.
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![MCP](https://img.shields.io/badge/MCP_Server-111111?style=flat-square) ![AppleScript](https://img.shields.io/badge/AppleScript-000000?style=flat-square&logo=apple&logoColor=white)
+
+[![Repo](https://img.shields.io/badge/View_repo-181717?style=for-the-badge&logo=github)](https://github.com/frozzel/mail-drafts-mcp)
 
 ---
 
