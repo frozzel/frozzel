@@ -36,7 +36,9 @@ Visitors talk to Arwin and it answers out loud through a 3D avatar with lip-sync
 
 ### 🍽️ Harbor Street Tavern: AI Takeout Ordering &nbsp;<sub>live demo</sub>
 
-https://github.com/user-attachments/assets/85ad262e-b0c5-47af-b369-5b7fc5d9dde8
+https://github.com/user-attachments/assets/f3c7b312-773f-4bdf-be9d-fb7d8bee9f7e
+
+
 
 Arwin as a restaurant host: talk or type your order and she builds the ticket in real time. GPT-4o changes the order only through tool calls that are checked against the menu in code, so the AI can't invent items or prices. Paid add-ons and upsells are charged correctly (all money math in cents), allergy answers come only from menu data, she reads the order back, and phone and email are typed instead of spoken. Built on 30 years of running restaurants.
 
