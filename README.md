@@ -5,7 +5,7 @@
 
 <p align="center">
 I build AI that works for real businesses: AI voice assistants that talk with customers and capture leads, RAG apps that answer from your own documents, LLM pipelines that create and publish on autopilot, and the APIs that tie it all into the tools a business already runs on.<br>
-13+ years running restaurant teams taught me to start with the customer's problem and ship.
+30 years in restaurants taught me to start with the customer's problem and ship.
 </p>
 
 <p align="center">
