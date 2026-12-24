@@ -14,7 +14,7 @@ I build AI that works for real businesses: AI voice assistants that talk with cu
 <a href="https://linkedin.com/in/dennis-hickox-1b0a10227"><img src="https://img.shields.io/badge/LinkedIn-0A66C2.svg?style=for-the-badge&logo=LinkedIn&logoColor=white"></a>
 <a href="https://drive.google.com/file/d/1pVEx7_QXj_f51WvjgCYY0ATrvGv4t_gu/view"><img src="https://img.shields.io/badge/IBM_AI_Developer-054ADA.svg?style=for-the-badge&logo=IBM&logoColor=white"></a>
 <a href="https://www.salesforce.com/trailblazer/dhickox1"><img src="https://img.shields.io/badge/Salesforce_Certified-00A1E0.svg?style=for-the-badge&logo=Salesforce&logoColor=white"></a>
-<a href="https://drive.google.com/file/d/1CP9By-ne-0wNJV5oPaMWgpZTmYzfDXlg/view?usp=sharing"><img src="https://img.shields.io/badge/HubSpot_Certifications_(2024)-FF7A59.svg?style=for-the-badge&logo=HubSpot&logoColor=white"></a>
+<a href="https://drive.google.com/file/d/1CP9By-ne-0wNJV5oPaMWgpZTmYzfDXlg/view?usp=sharing"><img src="https://img.shields.io/badge/HubSpot_2024-FF7A59.svg?style=for-the-badge&logo=HubSpot&logoColor=white"></a>
 <a href="https://drive.google.com/file/d/1PW6IOubCGghuNoB-nUXobNl1ErvxVR7m/view"><img src="https://img.shields.io/badge/Google_Certified-4285F4.svg?style=for-the-badge&logo=Google&logoColor=white"></a>
 <a href="https://www.youtube.com/channel/UCeHPkw1Uk9QhMTu35Yf1FBQ/featured"><img src="https://img.shields.io/badge/YouTube-FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white"></a>
 <img src="https://komarev.com/ghpvc/?username=frozzel&label=PROFILE+VIEWS&style=for-the-badge&color=7033FD">
